@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DevLog — Sprint 4 | ANIMA</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">ANIMA<span>.</span></a>
+
+            <div class="nav-links">
+                <a href="#integratie">Integratie</a>
+                <a href="#verhaallijn">Verhaallijn</a>
+                <a href="#gesprekken">Gesprekken</a>
+                <a href="#expo">Expositie</a>
+                <a href="#reflectie">Reflectie</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                DEVLOG / SPRINT 04
+            </div>
+
+            <h1>
+                Bringing the experience together.
+            </h1>
+
+            <p class="hero-description">
+                Van losse systemen naar één interactieve ervaring: de verhaallijn,
+                video, AI-gesprekken, audio en de 3D-mentor samenbrengen.
+            </p>
+
+            <div class="hero-meta">
+                <span>Creative Technology</span>
+                <span>•</span>
+                <span>Sprint 4</span>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="content">
+
+        <!-- Integratie -->
+        <section id="integratie" class="section">
+
+            <div class="section-number">01</div>
+
+            <div class="section-content">
+
+                <h2>Project afronden</h2>
+
+                <p>
+                    De uitdaging was om vijf individuele systemen samen te laten
+                    werken. De onderdelen bestonden al, maar vormden nog geen
+                    samenhangende ervaring.
+                </p>
+
+                <ul class="feature-list">
+                    <li>Video’s voor de immersive room</li>
+                    <li>Een LLM waarmee de gebruiker een gesprek kan voeren, inclusief text-to-speech</li>
+                    <li>Een verhaallijn in een document</li>
+                    <li>Een 3D-VTuber</li>
+                    <li>Hardware waarmee de gebruiker via een microfoon met de LLM kan praten</li>
+                </ul>
+
+                <p>
+                    Deze sprint stond daarom in het teken van de systemen op elkaar
+                    aansluiten en ze onderdeel maken van één interactieve ervaring.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Verhaallijn -->
+        <section id="verhaallijn" class="section">
+
+            <div class="section-number">02</div>
+
+            <div class="section-content">
+
+                <h2>Een dynamische verhaallijn</h2>
+
+                <p>
+                    De gebruiker doorloopt een korte verhaallijn waarin die de rol
+                    speelt van een student met sociale angst. In het verhaal moet
+                    de student met een docent praten.
+                </p>
+
+                <p>
+                    Omdat teamgenoten de verhaallijn eenvoudig moeten kunnen
+                    aanpassen, leest de controller het verhaal uit verschillende
+                    YAML-bestanden. Zo kan het verhaal dynamisch worden afgespeeld
+                    zonder dat de controller voor iedere wijziging aangepast hoeft
+                    te worden.
+                </p>
+
+                <p>De controller kan onder andere:</p>
+
+                <ul class="feature-list">
+                    <li>Video’s afspelen</li>
+                    <li>Special effects starten</li>
+                    <li>Audio afspelen op basis van de moeilijkheidsgraad</li>
+                    <li>De 3D-mentor een emotie laten tonen</li>
+                </ul>
+
+                <figure class="image-card large">
+                    <img
+                        src="images/sprint4/story_vid.png"
+                        alt="Voorbeeld van een video die vanuit de verhaallijn wordt afgespeeld"
+                    >
+                </figure>
+
+                <figure class="image-card">
+                    <img
+                        src="images/sprint4/story_convo.png"
+                        alt="Voorbeeld van een gesprek binnen de verhaallijn"
+                    >
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- Moeilijkheid -->
+        <section id="moeilijkheid" class="section">
+
+            <div class="section-number">03</div>
+
+            <div class="section-content">
+
+                <h2>De moeilijkheid loopt op</h2>
+
+                <p>
+                    Tijdens de verhaallijn wordt de AI geleidelijk gemener. Ik heb
+                    een systeem gemaakt dat de moeilijkheid stap voor stap verhoogt.
+                    Het startniveau van de gebruiker bepaalt vanaf welk niveau de
+                    ervaring begint.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Cutscenes en audio -->
+        <section id="audio" class="section">
+
+            <div class="section-number">04</div>
+
+            <div class="section-content">
+
+                <h2>Cutscenes en audio-opnames</h2>
+
+                <p>
+                    In de vorige sprint maakte ik video’s in Blender voor het
+                    project. Eerst nam ik de voice-lines zelf op en voegde ik die
+                    als audio aan de video’s toe.
+                </p>
+
+                <p>
+                    Dat zorgde voor een verschil tussen de stem in de cutscenes en
+                    de stem die de text-to-speech in de rest van het project
+                    gebruikte. Daarom heb ik gewerkt aan de audio voor de
+                    cutscenes, zodat die beter aansluit bij de TTS-stem.
+                </p>
+
+                <figure class="image-card large">
+                    <video controls width="100%" preload="metadata">
+                        <source src="images/sprint4/cutscenes.mp4" type="video/mp4">
+                        Je browser ondersteunt het afspelen van deze video niet.
+                    </video>
+                    <figcaption>Cutscenes voor het project.</figcaption>
+                </figure>
+
+                <figure class="image-card">
+                    <video controls width="100%" preload="metadata">
+                        <source src="images/sprint4/audiolab.mp4" type="video/mp4">
+                        Je browser ondersteunt het afspelen van deze video niet.
+                    </video>
+                    <figcaption>Werken aan de audio-opnames.</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- Gesprekken -->
+        <section id="gesprekken" class="section">
+
+            <div class="section-number">05</div>
+
+            <div class="section-content">
+
+                <h2>Gesprekken met context</h2>
+
+                <p>
+                    Een teamgenoot had een LLM aan het project toegevoegd. Tijdens
+                    het verhaal kan de gebruiker met twee verschillende LLM’s een
+                    gesprek voeren.
+                </p>
+
+                <p>
+                    Ik bouwde een systeem dat de LLM context geeft over het verhaal
+                    en uitlegt wat de taak op dat moment is. Op basis van die taak
+                    kan de LLM zelf een passend gesprek bedenken.
+                </p>
+
+                <figure class="image-card large">
+                    <img
+                        src="images/sprint4/llm_context.png"
+                        alt="Context en taakomschrijving die aan de LLM worden meegegeven"
+                    >
+                    <figcaption>De verhaalcontext en taak voor de LLM.</figcaption>
+                </figure>
+
+                <p>Die context vormt de basis voor de vragen die de LLM stelt:</p>
+
+                <figure class="image-card">
+                    <img
+                        src="images/sprint4/llm_vraag.png"
+                        alt="Voorbeeld van een vraag die de LLM tijdens het gesprek stelt"
+                    >
+                    <figcaption>Een voorbeeld van een vraag uit het LLM-gesprek.</figcaption>
+                </figure>
+
+                <p>
+                    De kwaliteit van de gesprekken zelf viel buiten mijn
+                    verantwoordelijkheid; mijn bijdrage lag bij de mogelijkheid
+                    om de LLM van verhaalcontext en een duidelijke taak te
+                    voorzien.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Expositie -->
+        <section id="expo" class="section">
+
+            <div class="section-number">06</div>
+
+            <div class="section-content">
+
+                <h2>De ervaring voor de expositie</h2>
+
+                <p>
+                    Omdat ik verantwoordelijk was voor de beelden, dacht ik na over
+                    hoe bezoekers tijdens de expositie een vergelijkbare ervaring
+                    konden krijgen.
+                </p>
+
+                <p>
+                    Het ontwerp bestaat uit drie schermen met een tafel in het
+                    midden. Op de tafel zitten een knop, een microfoon en een grote
+                    startknop, zodat bezoekers de verhaallijn eenvoudig kunnen
+                    beginnen.
+                </p>
+
+                <figure class="image-card large">
+                    <img
+                        src="images/sprint4/expo_design.png"
+                        alt="Ontwerp voor de opstelling van de expositie"
+                    >
+                    <figcaption>Concept voor de interactieve expo-opstelling.</figcaption>
+                </figure>
+
+                <figure class="image-card">
+                    <img
+                        src="images/sprint4/expo_viewer.png"
+                        alt="Perspectief van een bezoeker bij de expo-opstelling"
+                    >
+                    <figcaption>De opstelling bekeken vanuit het perspectief van een bezoeker.</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- Gebruikersinteractie -->
+        <section id="interactie" class="section">
+
+            <div class="section-number">07</div>
+
+            <div class="section-content">
+
+                <h2>Inzicht in gebruikersinteractie</h2>
+
+                <p>
+                    Voor de opdrachtgever is het interessant om te zien hoe
+                    gebruikers reageren wanneer de LLM gemener wordt. Daarom heb
+                    ik een systeem gemaakt dat het gesprek gedurende de hele
+                    verhaallijn bijhoudt, zodat de gesprekken met de opdrachtgever
+                    gedeeld kunnen worden.
+                </p>
+
+                <div class="concept-box">
+                    <span class="concept-label">AANDACHTSPUNT — TESTEN</span>
+                    <p>
+                        Voordat mensen de ervaring testen, moeten we hen informeren
+                        dat hun gesprek wordt bijgehouden en mogelijk met de
+                        opdrachtgever wordt gedeeld.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Reflectie -->
+        <section id="reflectie" class="section">
+
+            <div class="section-number">08</div>
+
+            <div class="section-content">
+
+                <h2>Reflectie</h2>
+
+                <div class="reflection">
+                    <h3>Wat heb ik geleerd?</h3>
+
+                    <p>
+                        Ik vind werken met camera’s heel leuk. Ook heb ik geleerd
+                        dat het feit dat onderdelen al bestaan, niet betekent dat
+                        het eenvoudig is om ze met elkaar te integreren.
+                    </p>
+
+                    <p>
+                        Ik heb deze sprint oprecht veel te veel gewerkt en zwaar
+                        onderschat hoeveel tijd de integratie zou kosten.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            <div>
+                <span class="footer-label">ANIMA / DEVLOG</span>
+                <p>Sprint 04 — Integratie & Expositie</p>
+            </div>
+
+            <div class="footer-right">
+                <span>Creative Technology</span>
+            </div>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
